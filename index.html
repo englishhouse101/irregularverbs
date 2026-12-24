@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irregular Verb Forms (Appendix F) — English House 101 by Ahmad Dahlan (Alan)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- jsPDF for client-side PDF generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <!-- Google Fonts: Inter & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+          },
+          colors: {
+            paper: '#FDFBF7',
+            sand: '#F5EFE6',
+            clay: '#C86D51',
+            clayDark: '#A85238',
+            ochre: '#E6A15C',
+            sage: '#5E8B7E',
+            sageDark: '#436B5F',
+            ink: '#2C2A29',
+            muted: '#6E6A66',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FDFBF7;
+      color: #2C2A29;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .watercolor-paper {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255, 224, 150, 0.35), transparent 45%),
+        radial-gradient(circle at 85% 30%, rgba(164, 212, 228, 0.35), transparent 50%),
+        radial-gradient(circle at 50% 85%, rgba(190, 214, 178, 0.4), transparent 55%),
+        #FDFBF7;
+    }
+
+    .perspective-1000 { perspective: 1200px; }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card-inner.is-flipped { transform: rotateY(180deg); }
+    .flip-card-front, .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 1.25rem;
+    }
+    .flip-card-back { transform: rotateY(180deg); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-amber-200 selection:text-amber-900">
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm w-full px-4 sm:px-0"></div>
+
+  <!-- ===================================================================== -->
+  <!-- WELCOME COVER SCREEN                                                  -->
+  <!-- ===================================================================== -->
+  <div id="cover-screen" class="min-h-screen flex flex-col justify-between w-full max-w-4xl mx-auto px-3 sm:px-6 py-5 sm:py-8">
+    <div class="my-auto bg-white rounded-3xl overflow-hidden shadow-xl border-2 border-amber-200/90">
+      <div class="relative w-full aspect-[21/9] sm:aspect-[24/8] min-h-[170px] max-h-[260px] overflow-hidden watercolor-paper flex items-center justify-center">
+        <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" class="w-full h-full block">
+          <defs>
+            <linearGradient id="warmSky" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F5EAD6" />
+              <stop offset="50%" stop-color="#E1EFE2" />
+              <stop offset="100%" stop-color="#D5E3EB" />
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="320" fill="url(#warmSky)" />
+          <circle cx="200" cy="80" r="120" fill="#F2C97D" opacity="0.28" />
+          <circle cx="1020" cy="240" r="150" fill="#5E8B7E" opacity="0.18" />
+          <circle cx="600" cy="160" r="95" fill="#C86D51" opacity="0.14" />
+          <!-- Minimalist Open Book Motif -->
+          <g transform="translate(460, 88)">
+            <rect x="0" y="20" width="136" height="106" rx="10" fill="#FFFFFF" stroke="#C86D51" stroke-width="4" opacity="0.95" />
+            <rect x="144" y="20" width="136" height="106" rx="10" fill="#FFFFFF" stroke="#5E8B7E" stroke-width="4" opacity="0.95" />
+            <line x1="24" y1="50" x2="112" y2="50" stroke="#E6A15C" stroke-width="6" stroke-linecap="round" />
+            <line x1="24" y1="74" x2="96" y2="74" stroke="#D6CFC4" stroke-width="5" stroke-linecap="round" />
+            <line x1="24" y1="96" x2="108" y2="96" stroke="#D6CFC4" stroke-width="5" stroke-linecap="round" />
+            <line x1="168" y1="50" x2="256" y2="50" stroke="#5E8B7E" stroke-width="6" stroke-linecap="round" />
+            <line x1="168" y1="74" x2="240" y2="74" stroke="#D6CFC4" stroke-width="5" stroke-linecap="round" />
+            <line x1="168" y1="96" x2="250" y2="96" stroke="#D6CFC4" stroke-width="5" stroke-linecap="round" />
+          </g>
+        </svg>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-900/20 via-transparent to-transparent"></div>
+      </div>
+
+      <div class="p-6 sm:p-10 text-center space-y-6 bg-gradient-to-b from-white via-paper to-sand/50">
+        <div class="space-y-2">
+          <p class="text-xs sm:text-sm font-bold tracking-widest uppercase text-stone-600 mb-2">
+            English House 101 <span class="normal-case font-serif italic font-light tracking-normal text-clayDark ml-1 text-[11px] sm:text-xs">by Ahmad Dahlan (Alan)</span>
+          </p>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-300/70">
+            <span>📘</span> Appendix F Interactive Practice
+          </span>
+          <h1 class="font-serif text-3xl sm:text-5xl font-bold text-stone-900 tracking-tight">
+            Irregular Verb Forms
+          </h1>
+          <p class="font-serif italic text-base sm:text-lg text-stone-600">
+            86 Essential Irregular Verbs (Exercise F1), Reference Chart &amp; Flashcards
+          </p>
+        </div>
+
+        <form onsubmit="handleStartLearning(event)" class="max-w-md mx-auto space-y-4 text-left bg-white p-5 sm:p-6 rounded-2xl border border-amber-200 shadow-sm">
+          <div>
+            <label for="cover-student-name" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">
+              Student Full Name <span class="text-rose-600">*</span>
+            </label>
+            <input
+              id="cover-student-name"
+              type="text"
+              required
+              placeholder="Type your full name to begin..."
+              oninput="syncStudentName(this.value)"
+              class="w-full px-4 py-3 text-sm sm:text-base rounded-xl border-2 border-amber-300/90 bg-paper focus:bg-white focus:outline-none focus:border-clay transition"
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3.5 px-6 rounded-2xl bg-clay hover:bg-clayDark text-white font-bold text-base shadow-md transition active:scale-[0.99] flex items-center justify-center gap-2"
+          >
+            <span>Start Learning</span>
+            <span>→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN LEARNING WORKSPACE                                               -->
+  <!-- ===================================================================== -->
+  <div id="main-app-container" class="hidden w-full max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 flex-1 flex flex-col">
+
+    <!-- HEADER -->
+    <header class="rounded-3xl overflow-hidden shadow-md border border-amber-200/80 bg-white mb-5">
+      <div class="bg-gradient-to-r from-clay via-clayDark to-stone-800 px-5 sm:px-7 py-5 text-white flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-amber-200 mb-0.5">Appendix F • 86 Irregular Verbs</span>
+          <h1 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight leading-tight">English House 101</h1>
+          <p class="font-serif italic font-light text-amber-100 text-xs sm:text-sm">by Ahmad Dahlan (Alan)</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="header-progress-badge" class="px-3 py-1.5 rounded-full bg-white/15 backdrop-blur border border-white/25 text-white text-xs font-bold">
+            0 / 3 Sets Checked
+          </span>
+          <span id="header-total-score" class="px-3 py-1.5 rounded-full bg-amber-200 text-amber-950 text-xs font-bold">
+            Total: 0 / 86
+          </span>
+        </div>
+      </div>
+
+      <div class="bg-sand/70 px-4 sm:px-6 py-2.5 border-t border-amber-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <div class="flex items-center gap-2 flex-1">
+          <label for="student-name-input" class="text-xs font-semibold uppercase tracking-wider text-stone-600 whitespace-nowrap">Student:</label>
+          <input
+            id="student-name-input"
+            type="text"
+            placeholder="Student name..."
+            oninput="syncStudentName(this.value)"
+            class="w-full max-w-xs px-3 py-1 text-sm font-semibold rounded-xl border border-amber-300/90 bg-white focus:outline-none focus:ring-2 focus:ring-clay/40"
+          />
+        </div>
+        <div class="flex items-center gap-2 text-xs font-medium text-stone-600">
+          <span>Requirement:</span>
+          <span class="px-2.5 py-1 rounded-full bg-amber-200/80 text-amber-950 font-bold">Check 1+ set to unlock PDF</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================================================================= -->
+    <!-- UNIFIED SANDWICH / HAMBURGER NAVIGATION                           -->
+    <!-- ================================================================= -->
+    <nav aria-label="Learning Sections" class="relative mb-5">
+      <div class="flex items-center justify-between gap-3 bg-white border border-amber-200/80 rounded-2xl px-4 py-2.5 shadow-sm">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="text-xs font-semibold uppercase tracking-wider text-stone-400">Section:</span>
+          <span id="nav-active-label" class="text-sm sm:text-base font-bold text-stone-900 truncate">📚 Reference Chart (86)</span>
+        </div>
+        <button
+          id="hamburger-toggle-btn"
+          type="button"
+          onclick="toggleHamburgerMenu()"
+          aria-expanded="false"
+          aria-controls="hamburger-menu-panel"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-clay hover:bg-clayDark text-white text-sm font-bold shadow-sm transition active:scale-95 shrink-0 cursor-pointer"
+        >
+          <span id="hamburger-icon">☰</span>
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <!-- Frosted-Glass Vertical List Dropdown -->
+      <div
+        id="hamburger-menu-panel"
+        class="hidden absolute right-0 top-full mt-2 z-30 w-full sm:w-80 bg-white/90 backdrop-blur-md border-2 border-amber-200 rounded-2xl shadow-xl p-2 space-y-1"
+      >
+        <p class="px-3 pt-1.5 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-stone-400">Study &amp; Learn</p>
+        <button
+          type="button"
+          onclick="selectMenuMode('study')"
+          id="mode-btn-study"
+          class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold bg-clay text-white shadow-sm transition cursor-pointer"
+        >
+          <span>📚 Reference Chart (86)</span>
+        </button>
+        <button
+          type="button"
+          onclick="selectMenuMode('flashcards')"
+          id="mode-btn-flashcards"
+          class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-amber-50 transition cursor-pointer"
+        >
+          <span>🗂️ Flashcards (86)</span>
+        </button>
+
+        <div class="border-t border-stone-100 my-1"></div>
+        <p class="px-3 pt-1 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-clayDark">Exercise F1 (Items 1–86)</p>
+        <button
+          type="button"
+          onclick="selectMenuMode('practice')"
+          id="mode-btn-practice"
+          class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-amber-50 transition cursor-pointer"
+        >
+          <span>📝 Exercises</span>
+          <span id="menu-exercises-badge" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-900">0 / 3</span>
+        </button>
+
+        <div class="border-t border-stone-100 my-1"></div>
+        <button
+          type="button"
+          onclick="selectMenuMode('report')"
+          id="mode-btn-report"
+          class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-amber-50 transition cursor-pointer"
+        >
+          <span>🏆 Result &amp; Send</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ================================================================= -->
+    <!-- MODE 1: STUDY / REFERENCE (DEFAULT ACTIVE)                        -->
+    <!-- ================================================================= -->
+    <section id="mode-study" class="space-y-5 flex-1">
+      <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-amber-200/80 flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+        <input
+          id="study-search"
+          type="text"
+          placeholder="Search verb, past, or participle..."
+          oninput="renderStudyList()"
+          class="flex-1 px-4 py-2.5 rounded-xl border-2 border-amber-200 bg-paper focus:bg-white focus:outline-none focus:border-sage text-sm"
+        />
+        <select
+          id="study-filter"
+          onchange="renderStudyList()"
+          class="px-4 py-2.5 rounded-xl border-2 border-amber-200 bg-paper focus:bg-white focus:outline-none focus:border-sage text-sm font-semibold"
+        >
+          <option value="all">All 86 Verbs</option>
+          <option value="Same">All 3 Same (bet / bet / bet)</option>
+          <option value="Past=PP">Past = Participle (buy / bought / bought)</option>
+          <option value="Base=PP">Base = Participle (come / came / come)</option>
+          <option value="Distinct">All 3 Different (break / broke / broken)</option>
+        </select>
+      </div>
+      <div id="study-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- MODE 2: 3D FLIP FLASHCARDS                                        -->
+    <!-- ================================================================= -->
+    <section id="mode-flashcards" class="hidden space-y-5 flex-1">
+      <div class="max-w-2xl mx-auto bg-white rounded-3xl p-5 sm:p-7 shadow-sm border border-amber-200/80 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
+          <div class="flex items-center gap-2">
+            <select id="fc-deck-filter" onchange="buildFlashcardDeck()" class="px-3 py-1.5 rounded-xl border border-amber-300 bg-paper text-xs font-bold">
+              <option value="all">All 86 Verbs</option>
+              <option value="Same">All 3 Same</option>
+              <option value="Past=PP">Past = Participle</option>
+              <option value="Base=PP">Base = Participle</option>
+              <option value="Distinct">All 3 Different</option>
+            </select>
+            <button type="button" onclick="shuffleFlashcards()" class="px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-bold cursor-pointer">🔀 Shuffle</button>
+          </div>
+          <span id="fc-counter" class="px-3 py-1 rounded-xl bg-sand text-stone-800 font-bold text-xs">1 / 86</span>
+        </div>
+
+        <div class="perspective-1000 w-full h-64 sm:h-72 cursor-pointer select-none" onclick="flipFlashcard()">
+          <div id="fc-inner" class="flip-card-inner">
+            <div class="flip-card-front bg-gradient-to-br from-amber-50 via-white to-orange-50 border-2 border-amber-200 shadow-sm p-6 flex flex-col items-center justify-center text-center gap-3">
+              <span id="fc-tag" class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-clay/10 text-clay">Pattern</span>
+              <h3 id="fc-base" class="font-serif text-3xl sm:text-4xl font-bold text-stone-900">beat</h3>
+              <p class="text-xs text-stone-400 font-medium">Tap card to reveal Past &amp; Participle</p>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-teal-50 via-white to-emerald-50 border-2 border-sage/40 shadow-sm p-6 flex flex-col items-center justify-center text-center gap-3">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-sageDark">Principal Parts</span>
+              <div class="flex flex-wrap items-center justify-center gap-3 text-center">
+                <div class="bg-white/90 px-4 py-2.5 rounded-xl border border-teal-100 shadow-sm">
+                  <span class="block text-[10px] uppercase font-bold text-stone-400">Base</span>
+                  <span id="fc-back-base" class="font-serif text-lg sm:text-xl font-bold text-stone-900"></span>
+                </div>
+                <div class="bg-white/90 px-4 py-2.5 rounded-xl border border-teal-100 shadow-sm">
+                  <span class="block text-[10px] uppercase font-bold text-stone-400">Past</span>
+                  <span id="fc-back-past" class="font-serif text-lg sm:text-xl font-bold text-clayDark"></span>
+                </div>
+                <div class="bg-white/90 px-4 py-2.5 rounded-xl border border-teal-100 shadow-sm">
+                  <span class="block text-[10px] uppercase font-bold text-stone-400">Participle</span>
+                  <span id="fc-back-pp" class="font-serif text-lg sm:text-xl font-bold text-sageDark"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center gap-2">
+          <button type="button" onclick="prevFlashcard()" class="px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-xs sm:text-sm font-bold cursor-pointer">← Prev</button>
+          <button type="button" onclick="flipFlashcard()" class="px-5 py-2.5 rounded-xl bg-clay hover:bg-clayDark text-white text-xs sm:text-sm font-bold cursor-pointer">🔄 Flip Card</button>
+          <button type="button" onclick="nextFlashcard()" class="px-4 py-2.5 rounded-xl bg-sage hover:bg-sageDark text-white text-xs sm:text-sm font-bold cursor-pointer">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- MODE 3: PRACTICE EXERCISES (SET 1, SET 2, SET 3)                  -->
+    <!-- ================================================================= -->
+    <section id="mode-practice" class="hidden space-y-5 flex-1">
+      <!-- Exercise Selector Tabs -->
+      <div class="flex flex-wrap gap-2" id="exercise-tabs"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- Questions Panel -->
+        <div class="lg:col-span-9 bg-white rounded-3xl p-4 sm:p-7 shadow-sm border border-amber-200/80 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-stone-200 pb-4">
+            <div>
+              <h2 id="ex-title" class="font-serif text-xl sm:text-2xl font-bold text-stone-900">Exercise F1 — Set 1 (1–29)</h2>
+              <p class="text-xs sm:text-sm text-stone-500">Fill in the missing box with the correct form of the verb.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <span id="ex-score-badge" class="hidden px-3.5 py-1.5 rounded-xl bg-emerald-100 text-emerald-950 font-bold text-sm"></span>
+              <button type="button" onclick="resetCurrentExercise()" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-rose-50 text-rose-700 border border-rose-200 font-bold text-xs transition cursor-pointer">
+                ↺ Reset Set
+              </button>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[460px]">
+              <thead>
+                <tr class="border-b-2 border-amber-200 text-xs font-bold uppercase tracking-wider text-stone-500">
+                  <th class="py-2.5 px-2 w-12">#</th>
+                  <th class="py-2.5 px-2">Verb (Base)</th>
+                  <th class="py-2.5 px-2">Past</th>
+                  <th class="py-2.5 px-2">Participle</th>
+                </tr>
+              </thead>
+              <tbody id="ex-table-body" class="divide-y divide-stone-100 text-sm"></tbody>
+            </table>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-stone-200">
+            <button type="button" onclick="resetCurrentExercise()" class="px-4 py-2.5 rounded-2xl bg-white hover:bg-rose-50 text-rose-700 border border-rose-200 font-bold text-sm transition cursor-pointer">
+              ↺ Reset
+            </button>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="showAnswersCurrentExercise()" class="px-4 py-2.5 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-950 font-bold text-sm transition cursor-pointer">
+                👁 Show Answers
+              </button>
+              <button type="button" id="ex-check-btn" onclick="checkCurrentExercise()" class="px-6 py-2.5 rounded-2xl bg-clay hover:bg-clayDark text-white font-bold text-sm shadow-md transition cursor-pointer">
+                Check Answers
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Guide Sidebar -->
+        <aside class="lg:col-span-3 lg:sticky lg:top-4 bg-white rounded-3xl p-5 shadow-sm border border-amber-200/80 space-y-3">
+          <div class="border-b border-stone-200 pb-2">
+            <h3 class="font-serif text-lg font-bold text-clayDark">Verb Patterns</h3>
+            <p class="text-xs text-stone-500">Recognize the 4 main groups.</p>
+          </div>
+          <div class="space-y-2.5 text-xs text-stone-700">
+            <div class="p-3 rounded-xl bg-amber-50/70 border border-amber-200">
+              <strong class="text-stone-900 block mb-0.5">All 3 Same</strong>
+              <span class="italic text-stone-600">bet, cost, cut, fit, hit, hurt, let, put, quit, read, shut</span>
+            </div>
+            <div class="p-3 rounded-xl bg-teal-50/70 border border-teal-200">
+              <strong class="text-stone-900 block mb-0.5">Past = Participle</strong>
+              <span class="italic text-stone-600">buy/bought, catch/caught, keep/kept, sell/sold, teach/taught</span>
+            </div>
+            <div class="p-3 rounded-xl bg-stone-50 border border-stone-200">
+              <strong class="text-stone-900 block mb-0.5">Base = Participle</strong>
+              <span class="italic text-stone-600">become/became/become, come/came/come, run/ran/run</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- MODE 4: RESULT & SEND (PDF + WHATSAPP + GMAIL)                    -->
+    <!-- ================================================================= -->
+    <section id="mode-report" class="hidden space-y-5 flex-1">
+      <div class="bg-white rounded-3xl p-5 sm:p-7 shadow-sm border border-amber-200/80 space-y-5">
+        <div class="border-b border-stone-200 pb-4">
+          <h2 class="font-serif text-xl sm:text-2xl font-bold text-stone-900">Result &amp; Send</h2>
+          <p class="text-xs sm:text-sm text-stone-500">Save your PDF report, share via WhatsApp, and automatically send results to your teacher's Gmail.</p>
+        </div>
+
+        <div id="report-locked-banner" class="bg-amber-50 border border-amber-300 rounded-2xl px-4 py-3 text-xs sm:text-sm text-amber-950 font-medium">
+          Complete and check <strong>at least 1 set (S1–S3)</strong> to unlock viewing, <strong>Save PDF Report</strong>, and <strong>Share WhatsApp (with PDF)</strong>.
+        </div>
+
+        <div id="report-results-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 p-4 rounded-2xl bg-paper border border-amber-200 text-xs sm:text-sm">
+          <div>Student: <strong id="report-student-name">Student</strong></div>
+          <div>Date: <strong id="report-date">—</strong></div>
+          <div>Overall Score: <strong id="report-overall-score" class="text-clayDark">Locked</strong></div>
+          <div>Set 1 (1–29): <strong id="report-s1">Not checked</strong></div>
+          <div>Set 2 (30–58): <strong id="report-s2">Not checked</strong></div>
+          <div>Set 3 (59–86): <strong id="report-s3">Not checked</strong></div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button id="btn-save-pdf" type="button" onclick="savePDFToDevice()" disabled class="flex-1 py-4 rounded-2xl bg-stone-200 text-stone-400 font-bold cursor-not-allowed transition">
+            📄 Save PDF Report
+          </button>
+          <button id="btn-share-whatsapp" type="button" onclick="shareOnWhatsApp()" disabled class="flex-1 py-4 rounded-2xl bg-stone-200 text-stone-400 font-bold cursor-not-allowed transition">
+            💬 Share WhatsApp (with PDF)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER WITH SMALL 'CLOSE' BUTTON TO RETURN TO WELCOME PAGE -->
+    <footer class="mt-8 pt-4 pb-6 border-t border-amber-200/70 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <button
+        type="button"
+        onclick="goBackToWelcome()"
+        class="text-xs font-semibold text-stone-500 hover:text-stone-900 px-3 py-1.5 rounded-xl border border-stone-200 hover:bg-stone-100 transition cursor-pointer"
+      >
+        ← Close
+      </button>
+      <button
+        type="button"
+        onclick="sendTestEmail()"
+        class="text-xs text-stone-400 hover:text-stone-600 transition cursor-pointer select-none focus:outline-none"
+      >
+        English House 101 <span class="font-serif italic">by Ahmad Dahlan (Alan)</span>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "eh101_irregular_verbs_v1";
+    const LESSON_TITLE = "Irregular Verb Forms (Appendix F)";
+    const scriptUrl = "https://script.google.com/macros/s/AKfycbyTq8tFS18b8d39tAk9CmFdzGziWlCOFug5SlJQTlPxSh3-mRDDeHtEt230UAtcw0AC/exec";
+
+    // All 86 items from Appendix F: Exercise F1 (exact blank column preserved: 'base', 'past', or 'pp')
+    const ALL_VERBS = [
+      { num: 1, base: "beat", past: "beat", pp: "beaten", blank: "base" },
+      { num: 2, base: "become", past: "became", pp: "become", blank: "past" },
+      { num: 3, base: "begin", past: "began", pp: "begun", blank: "base" },
+      { num: 4, base: "bet", past: "bet", pp: "bet", blank: "past" },
+      { num: 5, base: "bite", past: "bit", pp: "bitten", blank: "pp" },
+      { num: 6, base: "blow", past: "blew", pp: "blown", blank: "pp" },
+      { num: 7, base: "break", past: "broke", pp: "broken", blank: "past" },
+      { num: 8, base: "bring", past: "brought", pp: "brought", blank: "past" },
+      { num: 9, base: "build", past: "built", pp: "built", blank: "base" },
+      { num: 10, base: "buy", past: "bought", pp: "bought", blank: "pp" },
+      { num: 11, base: "catch", past: "caught", pp: "caught", blank: "past" },
+      { num: 12, base: "choose", past: "chose", pp: "chosen", blank: "base" },
+      { num: 13, base: "come", past: "came", pp: "come", blank: "past" },
+      { num: 14, base: "cost", past: "cost", pp: "cost", blank: "pp" },
+      { num: 15, base: "cut", past: "cut", pp: "cut", blank: "base" },
+      { num: 16, base: "dig", past: "dug", pp: "dug", blank: "past" },
+      { num: 17, base: "do", past: "did", pp: "done", blank: "pp" },
+      { num: 18, base: "draw", past: "drew", pp: "drawn", blank: "pp" },
+      { num: 19, base: "drink", past: "drank", pp: "drunk", blank: "base" },
+      { num: 20, base: "drive", past: "drove", pp: "driven", blank: "pp" },
+      { num: 21, base: "eat", past: "ate", pp: "eaten", blank: "past" },
+      { num: 22, base: "fall", past: "fell", pp: "fallen", blank: "pp" },
+      { num: 23, base: "feed", past: "fed", pp: "fed", blank: "base" },
+      { num: 24, base: "feel", past: "felt", pp: "felt", blank: "pp" },
+      { num: 25, base: "fight", past: "fought", pp: "fought", blank: "base" },
+      { num: 26, base: "find", past: "found", pp: "found", blank: "past" },
+      { num: 27, base: "fit", past: "fit", pp: "fit", blank: "base" },
+      { num: 28, base: "fly", past: "flew", pp: "flown", blank: "pp" },
+      { num: 29, base: "forget", past: "forgot", pp: "forgotten", blank: "past" },
+      { num: 30, base: "forgive", past: "forgave", pp: "forgiven", blank: "pp" },
+      { num: 31, base: "freeze", past: "froze", pp: "frozen", blank: "base" },
+      { num: 32, base: "get", past: "got", pp: "gotten", blank: "past" },
+      { num: 33, base: "give", past: "gave", pp: "given", blank: "pp" },
+      { num: 34, base: "go", past: "went", pp: "gone", blank: "pp" },
+      { num: 35, base: "grow", past: "grew", pp: "grown", blank: "base" },
+      { num: 36, base: "have", past: "had", pp: "had", blank: "base" },
+      { num: 37, base: "hear", past: "heard", pp: "heard", blank: "past" },
+      { num: 38, base: "hide", past: "hid", pp: "hidden", blank: "pp" },
+      { num: 39, base: "hit", past: "hit", pp: "hit", blank: "base" },
+      { num: 40, base: "hold", past: "held", pp: "held", blank: "pp" },
+      { num: 41, base: "hurt", past: "hurt", pp: "hurt", blank: "pp" },
+      { num: 42, base: "keep", past: "kept", pp: "kept", blank: "past" },
+      { num: 43, base: "know", past: "knew", pp: "known", blank: "base" },
+      { num: 44, base: "lead", past: "led", pp: "led", blank: "base" },
+      { num: 45, base: "leave", past: "left", pp: "left", blank: "pp" },
+      { num: 46, base: "lend", past: "lent", pp: "lent", blank: "base" },
+      { num: 47, base: "let", past: "let", pp: "let", blank: "past" },
+      { num: 48, base: "lose", past: "lost", pp: "lost", blank: "base" },
+      { num: 49, base: "make", past: "made", pp: "made", blank: "pp" },
+      { num: 50, base: "mean", past: "meant", pp: "meant", blank: "base" },
+      { num: 51, base: "meet", past: "met", pp: "met", blank: "pp" },
+      { num: 52, base: "pay", past: "paid", pp: "paid", blank: "past" },
+      { num: 53, base: "prove", past: "proved", pp: "proven", blank: "past" },
+      { num: 54, base: "put", past: "put", pp: "put", blank: "base" },
+      { num: 55, base: "quit", past: "quit", pp: "quit", blank: "past" },
+      { num: 56, base: "read", past: "read", pp: "read", blank: "base" },
+      { num: 57, base: "ride", past: "rode", pp: "ridden", blank: "pp" },
+      { num: 58, base: "ring", past: "rang", pp: "rung", blank: "pp" },
+      { num: 59, base: "rise", past: "rose", pp: "risen", blank: "base" },
+      { num: 60, base: "run", past: "ran", pp: "run", blank: "pp" },
+      { num: 61, base: "say", past: "said", pp: "said", blank: "pp" },
+      { num: 62, base: "see", past: "saw", pp: "seen", blank: "base" },
+      { num: 63, base: "sell", past: "sold", pp: "sold", blank: "base" },
+      { num: 64, base: "send", past: "sent", pp: "sent", blank: "past" },
+      { num: 65, base: "shoot", past: "shot", pp: "shot", blank: "base" },
+      { num: 66, base: "show", past: "showed", pp: "shown", blank: "past" },
+      { num: 67, base: "shut", past: "shut", pp: "shut", blank: "base" },
+      { num: 68, base: "sing", past: "sang", pp: "sung", blank: "base" },
+      { num: 69, base: "sink", past: "sank", pp: "sunk", blank: "past" },
+      { num: 70, base: "sit", past: "sat", pp: "sat", blank: "pp" },
+      { num: 71, base: "sleep", past: "slept", pp: "slept", blank: "base" },
+      { num: 72, base: "speak", past: "spoke", pp: "spoken", blank: "pp" },
+      { num: 73, base: "spend", past: "spent", pp: "spent", blank: "past" },
+      { num: 74, base: "stand", past: "stood", pp: "stood", blank: "base" },
+      { num: 75, base: "steal", past: "stole", pp: "stolen", blank: "base" },
+      { num: 76, base: "swim", past: "swam", pp: "swum", blank: "pp" },
+      { num: 77, base: "take", past: "took", pp: "taken", blank: "past" },
+      { num: 78, base: "teach", past: "taught", pp: "taught", blank: "pp" },
+      { num: 79, base: "tear", past: "tore", pp: "torn", blank: "past" },
+      { num: 80, base: "tell", past: "told", pp: "told", blank: "base" },
+      { num: 81, base: "think", past: "thought", pp: "thought", blank: "pp" },
+      { num: 82, base: "throw", past: "threw", pp: "thrown", blank: "base" },
+      { num: 83, base: "understand", past: "understood", pp: "understood", blank: "base" },
+      { num: 84, base: "wear", past: "wore", pp: "worn", blank: "past" },
+      { num: 85, base: "win", past: "won", pp: "won", blank: "base" },
+      { num: 86, base: "write", past: "wrote", pp: "written", blank: "pp" }
+    ];
+
+    function getVerbPattern(v) {
+      if (v.base === v.past && v.past === v.pp) return "Same";
+      if (v.past === v.pp) return "Past=PP";
+      if (v.base === v.pp) return "Base=PP";
+      return "Distinct";
+    }
+
+    function getPatternLabel(p) {
+      if (p === "Same") return "All 3 Same";
+      if (p === "Past=PP") return "Past = Participle";
+      if (p === "Base=PP") return "Base = Participle";
+      return "All 3 Different";
+    }
+
+    const EXERCISES = {
+      S1: { title: "Exercise F1 — Set 1 (1–29)", items: ALL_VERBS.slice(0, 29) },
+      S2: { title: "Exercise F1 — Set 2 (30–58)", items: ALL_VERBS.slice(29, 58) },
+      S3: { title: "Exercise F1 — Set 3 (59–86)", items: ALL_VERBS.slice(58, 86) }
+    };
+
+    const EXERCISE_KEYS = ["S1", "S2", "S3"];
+    const TOTAL_ITEMS = 86;
+
+    const MODE_LABELS = {
+      study: "📚 Reference Chart (86)",
+      flashcards: "🗂️ Flashcards (86)",
+      practice: "📝 Exercises",
+      report: "🏆 Result & Send"
+    };
+
+    const state = {
+      studentName: "",
+      activeMode: "study",
+      activeEx: "S1",
+      answers: { S1: {}, S2: {}, S3: {} },
+      checked: { S1: false, S2: false, S3: false },
+      scores: { S1: 0, S2: 0, S3: 0 },
+      fcDeck: [],
+      fcIndex: 0,
+      fcFlipped: false
+    };
+
+    function restoreState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          state.studentName = parsed.studentName || "";
+          state.activeEx = parsed.activeEx || "S1";
+          if (parsed.answers) state.answers = parsed.answers;
+          if (parsed.checked) state.checked = parsed.checked;
+          if (parsed.scores) state.scores = parsed.scores;
+        }
+      } catch (e) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          studentName: state.studentName,
+          activeEx: state.activeEx,
+          answers: state.answers,
+          checked: state.checked,
+          scores: state.scores
+        }));
+      } catch (e) {}
+    }
+
+    function showToast(msg, type = "info") {
+      const c = document.getElementById("toast-container");
+      if (!c) return;
+      const d = document.createElement("div");
+      const cls = type === "error"
+        ? "bg-rose-800 text-white"
+        : type === "success"
+          ? "bg-emerald-800 text-white"
+          : "bg-stone-900 text-white";
+      d.className = "pointer-events-auto px-4 py-3 rounded-2xl shadow-lg text-xs sm:text-sm font-semibold " + cls;
+      d.textContent = msg;
+      c.appendChild(d);
+      setTimeout(() => d.remove(), 3000);
+    }
+
+    function syncStudentName(val) {
+      state.studentName = (val || "").trim();
+      ["cover-student-name", "student-name-input"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el && el.value !== val) el.value = val;
+      });
+      const r = document.getElementById("report-student-name");
+      if (r) r.textContent = state.studentName || "Student";
+      saveState();
+    }
+
+    function handleStartLearning(e) {
+      e.preventDefault();
+      if (!state.studentName) return showToast("Please enter your full name.", "error");
+      document.getElementById("cover-screen").classList.add("hidden");
+      document.getElementById("main-app-container").classList.remove("hidden");
+      saveState();
+      switchMode("study");
+    }
+
+    function goBackToWelcome() {
+      toggleHamburgerMenu(true);
+      document.getElementById("main-app-container").classList.add("hidden");
+      document.getElementById("cover-screen").classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleHamburgerMenu(forceClose) {
+      const panel = document.getElementById("hamburger-menu-panel");
+      const btn = document.getElementById("hamburger-toggle-btn");
+      const icon = document.getElementById("hamburger-icon");
+      const open = forceClose ? false : panel.classList.contains("hidden");
+      panel.classList.toggle("hidden", !open);
+      btn.setAttribute("aria-expanded", String(open));
+      icon.textContent = open ? "✕" : "☰";
+    }
+
+    // Close menu when clicking outside
+    document.addEventListener("click", function (e) {
+      const panel = document.getElementById("hamburger-menu-panel");
+      const btn = document.getElementById("hamburger-toggle-btn");
+      if (panel && btn && !panel.classList.contains("hidden")) {
+        if (!panel.contains(e.target) && !btn.contains(e.target)) {
+          toggleHamburgerMenu(true);
+        }
+      }
+    });
+
+    function selectMenuMode(mode) {
+      toggleHamburgerMenu(true);
+      switchMode(mode);
+    }
+
+    function switchMode(mode) {
+      state.activeMode = mode;
+      document.getElementById("nav-active-label").textContent = MODE_LABELS[mode] || mode;
+      ["study", "flashcards", "practice", "report"].forEach(m => {
+        document.getElementById("mode-" + m).classList.toggle("hidden", m !== mode);
+        const btn = document.getElementById("mode-btn-" + m);
+        if (m === mode) {
+          btn.className = "w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold bg-clay text-white shadow-sm transition cursor-pointer";
+        } else {
+          btn.className = "w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-amber-50 transition cursor-pointer";
+        }
+      });
+
+      const badge = document.getElementById("menu-exercises-badge");
+      if (badge) {
+        badge.className = mode === "practice"
+          ? "px-2 py-0.5 rounded-full text-[11px] font-bold bg-white/25 text-white"
+          : "px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-900";
+      }
+
+      if (mode === "study") renderStudyList();
+      if (mode === "flashcards") {
+        if (!state.fcDeck.length) buildFlashcardDeck();
+        renderFlashcard();
+      }
+      if (mode === "report") updateReportView();
+    }
+
+    function updateHeaderProgress() {
+      const checkedCount = EXERCISE_KEYS.filter(k => state.checked[k]).length;
+      const totalScore = EXERCISE_KEYS.reduce((s, k) => s + (state.scores[k] || 0), 0);
+      document.getElementById("header-progress-badge").textContent = checkedCount + " / 3 Sets Checked";
+      document.getElementById("header-total-score").textContent = "Total: " + totalScore + " / " + TOTAL_ITEMS;
+      const menuBadge = document.getElementById("menu-exercises-badge");
+      if (menuBadge) menuBadge.textContent = checkedCount + " / 3";
+    }
+
+    function renderExerciseTabs() {
+      const wrap = document.getElementById("exercise-tabs");
+      wrap.innerHTML = "";
+      EXERCISE_KEYS.forEach(key => {
+        const ex = EXERCISES[key];
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const isActive = state.activeEx === key;
+        const isChecked = state.checked[key];
+        btn.className = "px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold border transition flex items-center gap-2 cursor-pointer " +
+          (isActive ? "bg-sage text-white border-sageDark shadow-sm" : "bg-white text-stone-700 border-amber-200 hover:bg-amber-50");
+        const label = key === "S1" ? "Set 1 (1–29)" : key === "S2" ? "Set 2 (30–58)" : "Set 3 (59–86)";
+        btn.innerHTML = `<span>${label}</span>` + (isChecked
+          ? `<span class="px-1.5 py-0.5 rounded-full text-[10px] ${isActive ? 'bg-white/25 text-white' : 'bg-emerald-100 text-emerald-800'}">${state.scores[key]}/${ex.items.length}</span>`
+          : "");
+        btn.onclick = () => {
+          state.activeEx = key;
+          saveState();
+          renderPractice();
+        };
+        wrap.appendChild(btn);
+      });
+    }
+
+    function renderPractice() {
+      renderExerciseTabs();
+      const ex = EXERCISES[state.activeEx];
+      const userAns = state.answers[state.activeEx] || {};
+      const isChecked = state.checked[state.activeEx];
+
+      document.getElementById("ex-title").textContent = ex.title;
+      const badge = document.getElementById("ex-score-badge");
+      if (isChecked) {
+        badge.textContent = "Score: " + state.scores[state.activeEx] + " / " + ex.items.length;
+        badge.classList.remove("hidden");
+      } else {
+        badge.classList.add("hidden");
+      }
+
+      const tbody = document.getElementById("ex-table-body");
+      tbody.innerHTML = "";
+
+      ex.items.forEach(item => {
+        const expected = item[item.blank];
+        const typed = (userAns[item.num] || "").trim().toLowerCase();
+        const ok = typed === expected.toLowerCase();
+
+        const tr = document.createElement("tr");
+        if (isChecked) {
+          tr.className = ok ? "bg-emerald-50/60" : "bg-rose-50/60";
+        } else {
+          tr.className = "hover:bg-paper/80";
+        }
+
+        const makeCell = (col) => {
+          const td = document.createElement("td");
+          td.className = "py-2.5 px-2 align-middle";
+          if (item.blank === col) {
+            const inp = document.createElement("input");
+            inp.type = "text";
+            inp.value = userAns[item.num] || "";
+            inp.placeholder = "Type " + (col === "base" ? "verb" : col === "past" ? "past" : "participle") + "...";
+            inp.autocomplete = "off";
+            inp.autocapitalize = "none";
+            inp.spellcheck = false;
+            inp.className = "w-full max-w-[160px] px-3 py-1.5 rounded-xl border text-sm font-semibold focus:outline-none transition " +
+              (isChecked
+                ? (ok ? "border-emerald-400 bg-white text-emerald-900" : "border-rose-400 bg-white text-rose-900")
+                : "border-amber-300 bg-paper focus:bg-white focus:border-clay");
+            inp.oninput = (e) => {
+              state.answers[state.activeEx][item.num] = e.target.value;
+              if (state.checked[state.activeEx]) {
+                state.checked[state.activeEx] = false;
+                document.getElementById("ex-score-badge").classList.add("hidden");
+                updateHeaderProgress();
+              }
+              saveState();
+            };
+            td.appendChild(inp);
+
+            if (isChecked && !ok) {
+              const hint = document.createElement("span");
+              hint.className = "block text-[11px] font-bold text-rose-700 mt-1";
+              hint.textContent = "Answer: " + expected;
+              td.appendChild(hint);
+            }
+          } else {
+            td.className += " font-medium text-stone-700";
+            td.textContent = item[col];
+          }
+          return td;
+        };
+
+        const tdNum = document.createElement("td");
+        tdNum.className = "py-2.5 px-2 font-bold text-stone-400 text-xs";
+        tdNum.textContent = item.num + ".";
+
+        tr.append(tdNum, makeCell("base"), makeCell("past"), makeCell("pp"));
+        tbody.appendChild(tr);
+      });
+
+      updateHeaderProgress();
+    }
+
+    function checkCurrentExercise() {
+      const ex = EXERCISES[state.activeEx];
+      const userAns = state.answers[state.activeEx] || {};
+      let sc = 0;
+      ex.items.forEach(item => {
+        const expected = item[item.blank].toLowerCase();
+        const typed = (userAns[item.num] || "").trim().toLowerCase();
+        if (typed === expected) sc++;
+      });
+      state.scores[state.activeEx] = sc;
+      state.checked[state.activeEx] = true;
+      saveState();
+      renderPractice();
+      showToast(ex.title + " checked! Score: " + sc + " / " + ex.items.length, sc === ex.items.length ? "success" : "info");
+    }
+
+    function showAnswersCurrentExercise() {
+      const ex = EXERCISES[state.activeEx];
+      ex.items.forEach(item => {
+        state.answers[state.activeEx][item.num] = item[item.blank];
+      });
+      state.scores[state.activeEx] = ex.items.length;
+      state.checked[state.activeEx] = true;
+      saveState();
+      renderPractice();
+      showToast("Showing correct answers for " + ex.title + ".", "info");
+    }
+
+    function resetCurrentExercise() {
+      const ex = EXERCISES[state.activeEx];
+      state.answers[state.activeEx] = {};
+      state.checked[state.activeEx] = false;
+      state.scores[state.activeEx] = 0;
+      saveState();
+      renderPractice();
+      showToast(ex.title + " has been reset.", "info");
+    }
+
+    function renderStudyList() {
+      const q = (document.getElementById("study-search").value || "").trim().toLowerCase();
+      const filter = document.getElementById("study-filter").value;
+      const grid = document.getElementById("study-grid");
+      grid.innerHTML = "";
+
+      ALL_VERBS.forEach(item => {
+        const pattern = getVerbPattern(item);
+        if (filter !== "all" && pattern !== filter) return;
+        if (q && !item.base.toLowerCase().includes(q) && !item.past.toLowerCase().includes(q) && !item.pp.toLowerCase().includes(q)) return;
+
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-2xl p-4 border border-amber-200/80 shadow-sm space-y-2 hover:border-clay/60 transition";
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-stone-400">#${item.num}</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-900">${getPatternLabel(pattern)}</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center pt-1">
+            <div class="bg-paper rounded-xl p-2 border border-amber-100">
+              <span class="block text-[9px] font-bold uppercase text-stone-400">Base</span>
+              <span class="font-serif text-sm font-bold text-stone-900">${item.base}</span>
+            </div>
+            <div class="bg-paper rounded-xl p-2 border border-amber-100">
+              <span class="block text-[9px] font-bold uppercase text-stone-400">Past</span>
+              <span class="font-serif text-sm font-bold text-clayDark">${item.past}</span>
+            </div>
+            <div class="bg-paper rounded-xl p-2 border border-amber-100">
+              <span class="block text-[9px] font-bold uppercase text-stone-400">Participle</span>
+              <span class="font-serif text-sm font-bold text-sageDark">${item.pp}</span>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function buildFlashcardDeck() {
+      const filter = document.getElementById("fc-deck-filter").value;
+      state.fcDeck = ALL_VERBS.filter(item => filter === "all" || getVerbPattern(item) === filter);
+      state.fcIndex = 0;
+      state.fcFlipped = false;
+      renderFlashcard();
+    }
+
+    function renderFlashcard() {
+      if (!state.fcDeck.length) return;
+      const c = state.fcDeck[state.fcIndex];
+      document.getElementById("fc-counter").textContent = (state.fcIndex + 1) + " / " + state.fcDeck.length;
+      document.getElementById("fc-tag").textContent = getPatternLabel(getVerbPattern(c));
+      document.getElementById("fc-base").textContent = c.base;
+      document.getElementById("fc-back-base").textContent = c.base;
+      document.getElementById("fc-back-past").textContent = c.past;
+      document.getElementById("fc-back-pp").textContent = c.pp;
+      document.getElementById("fc-inner").classList.toggle("is-flipped", state.fcFlipped);
+    }
+
+    function flipFlashcard() { state.fcFlipped = !state.fcFlipped; renderFlashcard(); }
+    function nextFlashcard() { state.fcIndex = (state.fcIndex + 1) % state.fcDeck.length; state.fcFlipped = false; renderFlashcard(); }
+    function prevFlashcard() { state.fcIndex = (state.fcIndex - 1 + state.fcDeck.length) % state.fcDeck.length; state.fcFlipped = false; renderFlashcard(); }
+    function shuffleFlashcards() { state.fcDeck.sort(() => Math.random() - 0.5); state.fcIndex = 0; state.fcFlipped = false; renderFlashcard(); }
+
+    function updateReportView() {
+      const checkedCount = EXERCISE_KEYS.filter(k => state.checked[k]).length;
+      const unlocked = checkedCount >= 1;
+      const total = EXERCISE_KEYS.reduce((s, k) => s + (state.scores[k] || 0), 0);
+      const pct = Math.round((total / TOTAL_ITEMS) * 100);
+
+      document.getElementById("report-locked-banner").classList.toggle("hidden", unlocked);
+      document.getElementById("report-results-grid").classList.toggle("opacity-50", !unlocked);
+      document.getElementById("report-student-name").textContent = state.studentName || "Student";
+      document.getElementById("report-date").textContent = new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+      document.getElementById("report-overall-score").textContent = unlocked ? (total + " / " + TOTAL_ITEMS + " (" + pct + "%)") : "Locked";
+      EXERCISE_KEYS.forEach(k => {
+        const len = EXERCISES[k].items.length;
+        document.getElementById("report-" + k.toLowerCase()).textContent = state.checked[k] ? (state.scores[k] + " / " + len) : "Not checked";
+      });
+
+      const pdfBtn = document.getElementById("btn-save-pdf");
+      const waBtn = document.getElementById("btn-share-whatsapp");
+      pdfBtn.disabled = !unlocked;
+      waBtn.disabled = !unlocked;
+      pdfBtn.className = unlocked
+        ? "flex-1 py-4 rounded-2xl bg-clay hover:bg-clayDark text-white font-bold shadow-md transition active:scale-[0.99] cursor-pointer"
+        : "flex-1 py-4 rounded-2xl bg-stone-200 text-stone-400 font-bold cursor-not-allowed transition";
+      waBtn.className = unlocked
+        ? "flex-1 py-4 rounded-2xl bg-sage hover:bg-sageDark text-white font-bold shadow-md transition active:scale-[0.99] cursor-pointer"
+        : "flex-1 py-4 rounded-2xl bg-stone-200 text-stone-400 font-bold cursor-not-allowed transition";
+    }
+
+    function buildPDF() {
+      if (!window.jspdf || !window.jspdf.jsPDF) {
+        showToast("PDF library not loaded yet. Please check your internet connection.", "error");
+        return null;
+      }
+      const doc = new window.jspdf.jsPDF();
+      const doneKeys = EXERCISE_KEYS.filter(k => state.checked[k]);
+      const total = doneKeys.reduce((s, k) => s + (state.scores[k] || 0), 0);
+      const maxScore = doneKeys.reduce((s, k) => s + EXERCISES[k].items.length, 0);
+      const pct = maxScore > 0 ? Math.round((total / maxScore) * 100) : 0;
+      const pageWidth = doc.internal.pageSize.getWidth();
+      const pageHeight = doc.internal.pageSize.getHeight();
+      const margin = 15;
+      const contentWidth = pageWidth - margin * 2;
+      let y = 15;
+
+      function ensureSpace(needed) {
+        if (y + needed > pageHeight - 16) {
+          doc.addPage();
+          y = 18;
+        }
+      }
+
+      function addSectionBanner(title) {
+        ensureSpace(14);
+        doc.setFillColor(245, 239, 230);
+        doc.roundedRect(margin, y, contentWidth, 9, 2, 2, "F");
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(11);
+        doc.setTextColor(44, 42, 41);
+        doc.text(title, margin + 4, y + 6.2);
+        y += 14;
+      }
+
+      function addWrappedText(text, opts) {
+        const { font = "helvetica", style = "normal", size = 9, color = [44, 42, 41], lineHeight = 4.4, indent = 0, spaceAfter = 1.5 } = opts || {};
+        doc.setFont(font, style);
+        doc.setFontSize(size);
+        doc.setTextColor(color[0], color[1], color[2]);
+        const lines = doc.splitTextToSize(text, contentWidth - indent);
+        lines.forEach(line => {
+          ensureSpace(lineHeight + 2);
+          doc.text(line, margin + indent, y);
+          y += lineHeight;
+        });
+        y += spaceAfter;
+      }
+
+      // Terracotta Header Banner
+      doc.setFillColor(200, 109, 81);
+      doc.rect(0, 0, pageWidth, 34, "F");
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(18);
+      doc.setTextColor(255, 255, 255);
+      doc.text("Irregular Verb Forms (Appendix F) - Result", margin, 16);
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(10);
+      doc.text("English House 101 by Ahmad Dahlan (Alan)", margin, 25);
+
+      y = 44;
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(10.5);
+      doc.setTextColor(44, 42, 41);
+      doc.text("Student: " + (state.studentName || "Student") + "   |   Score: " + total + "/" + maxScore + " (" + pct + "%)", margin, y);
+      y += 6;
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(9);
+      doc.setTextColor(110, 106, 102);
+      const dateStr = new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+      const doneSummary = doneKeys.map(k => k + ": " + state.scores[k] + "/" + EXERCISES[k].items.length).join("  ");
+      doc.text("Date: " + dateStr + (doneSummary ? "   |   " + doneSummary : ""), margin, y);
+      y += 8;
+
+      doneKeys.forEach((key, idx) => {
+        const ex = EXERCISES[key];
+        const userAns = state.answers[key] || {};
+        addSectionBanner((idx + 1) + ". " + ex.title + " (" + state.scores[key] + " / " + ex.items.length + ")");
+        ex.items.forEach(item => {
+          const expected = item[item.blank];
+          const picked = (userAns[item.num] || "").trim() || "(No answer)";
+          const ok = picked.toLowerCase() === expected.toLowerCase();
+          addWrappedText(
+            item.num + ". " + item.base + " / " + item.past + " / " + item.pp + " — " + (ok ? "[OK] " : "[X] ") + picked + (ok ? "" : "  |  Correct: " + expected),
+            { size: 8.5, color: ok ? [22, 101, 52] : [185, 28, 28], spaceAfter: 1.2 }
+          );
+        });
+        y += 2;
+      });
+
+      return doc;
+    }
+
+    function sendResultsToGmail(actionName, doc) {
+      if (!scriptUrl) return;
+      let pdfBase64 = "";
+      if (doc && typeof doc.output === "function") {
+        pdfBase64 = (doc.output("datauristring").split(",")[1]) || "";
+      }
+      const doneKeys = EXERCISE_KEYS.filter(k => state.checked[k]);
+      const total = doneKeys.reduce((s, k) => s + (state.scores[k] || 0), 0);
+      const maxScore = doneKeys.reduce((s, k) => s + EXERCISES[k].items.length, 0);
+      const pct = maxScore > 0 ? Math.round((total / maxScore) * 100) : 0;
+      const safeName = (state.studentName || "Student").replace(/\W+/g, "_");
+
+      fetch(scriptUrl, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          lessonTitle: LESSON_TITLE,
+          action: actionName,
+          studentName: state.studentName || "Student",
+          overallScore: total + "/" + maxScore + " (" + pct + "%)",
+          s1Score: state.checked.S1 ? (state.scores.S1 + "/29") : "Not checked",
+          s2Score: state.checked.S2 ? (state.scores.S2 + "/29") : "Not checked",
+          s3Score: state.checked.S3 ? (state.scores.S3 + "/28") : "Not checked",
+          pdfFileName: "EnglishHouse101_Irregular_Verbs_" + safeName + ".pdf",
+          pdfBase64
+        })
+      }).catch(() => {});
+    }
+
+    function sendTestEmail() {
+      const doc = buildPDF();
+      sendResultsToGmail("Test Email", doc);
+      showToast("Test report sent! Check your Gmail inbox.", "success");
+    }
+
+    function savePDFToDevice() {
+      const doc = buildPDF();
+      sendResultsToGmail("Save PDF", doc);
+      if (!doc) return;
+      const safeName = (state.studentName || "Student").replace(/\W+/g, "_");
+      doc.save("EnglishHouse101_Irregular_Verbs_" + safeName + ".pdf");
+      showToast("PDF report saved & sent to teacher!", "success");
+    }
+
+    function shareOnWhatsApp() {
+      const doc = buildPDF();
+      sendResultsToGmail("Share WhatsApp", doc);
+      if (doc) {
+        const safeName = (state.studentName || "Student").replace(/\W+/g, "_");
+        doc.save("EnglishHouse101_Irregular_Verbs_" + safeName + ".pdf");
+      }
+      const doneKeys = EXERCISE_KEYS.filter(k => state.checked[k]);
+      const total = doneKeys.reduce((s, k) => s + (state.scores[k] || 0), 0);
+      const maxScore = doneKeys.reduce((s, k) => s + EXERCISES[k].items.length, 0);
+      const pct = maxScore > 0 ? Math.round((total / maxScore) * 100) : 0;
+      const breakdown = doneKeys.map(k => "• " + k + ": " + state.scores[k] + "/" + EXERCISES[k].items.length).join("\n");
+      const msg = encodeURIComponent(
+        "*English House 101 — Irregular Verb Forms (Appendix F)*\n" +
+        "Student: " + (state.studentName || "Student") + "\n" +
+        "Score: " + total + "/" + maxScore + " (" + pct + "%)\n" +
+        breakdown + "\n\n" +
+        "*(PDF report has been downloaded to my device)*"
+      );
+      window.open("https://wa.me/?text=" + msg, "_blank", "noopener,noreferrer");
+      showToast("PDF downloaded & sent! Opening WhatsApp...", "success");
+    }
+
+    // Initialize on load
+    window.onload = function () {
+      restoreState();
+      if (state.studentName) {
+        syncStudentName(state.studentName);
+        document.getElementById("cover-screen").classList.add("hidden");
+        document.getElementById("main-app-container").classList.remove("hidden");
+      }
+      renderPractice();
+      switchMode("study");
+    };
+  </script>
+</body>
+</html>
